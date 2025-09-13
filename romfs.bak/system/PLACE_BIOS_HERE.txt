@@ -1,0 +1,1 @@
+Place scph5501.bin (and/or scph1001.bin) here — filenames must be lowercase.
